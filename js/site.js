@@ -19,8 +19,9 @@
 
   function initializeHeader() {
     const header = document.getElementById('hd');
+    const isMainPage = document.body.id === 'index';
     function updateHeader() {
-      header.classList.toggle('is-scrolled', window.scrollY > 0);
+      header.classList.toggle('is-scrolled', isMainPage || window.scrollY > 0);
     }
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
