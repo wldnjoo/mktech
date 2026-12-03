@@ -1,3 +1,7 @@
+#index .main_visual {
+  margin-top: 104px;
+}
+
 #hd::before {
   content: '';
   position: absolute;
@@ -85,5 +89,11 @@
 @media (max-width: 650px) {
   #bo_w .product_inquiry_wrap {
     margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  #index .main_visual {
+    margin-top: 70px;
   }
 }
