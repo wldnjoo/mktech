@@ -1,0 +1,563 @@
+@media all and (min-width: 1001px) {
+  #total_m_lay {
+    display: none;
+  }
+}
+
+@media all and (max-width: 1500px) {
+  .wrap {
+    width: 100%;
+    min-width: 320px;
+    padding: 0 3%;
+    box-sizing: border-box;
+    margin: 0 auto;
+  }
+
+  #top_menu {
+    right: 3%;
+  }
+
+  #logo {
+    left: 3%;
+  }
+
+  #sidebar .wrap {
+    padding: 0;
+  }
+
+  .sVisual {
+    height: 396px;
+    aspect-ratio: auto;
+  }
+
+  #sidebar:after {
+    display: none;
+  }
+
+  #sidebar {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+
+  .sVisual > div p {
+    top: 50%;
+  }
+}
+
+@media all and (max-width: 1400px) {
+  #sub_contents .wrap {
+    max-width: 100%;
+  }
+}
+
+@media all and (max-width: 1280px) {
+  .main_visual {
+    height: 889px;
+  }
+}
+
+@media all and (max-width: 1200px) {
+  .main_title h2 {
+    word-break: keep-all;
+  }
+
+  .main_title .mnum {
+    font-size: 44px;
+  }
+
+  .main_title h2 {
+    font-size: 44px;
+    font-weight: 900;
+    margin: 30px 0 35px 0;
+  }
+
+  .main_title h2 br {
+    display: none;
+  }
+
+  .main_title p {
+    font-size: 18px;
+  }
+
+  #main_03 h2 {
+    font-size: 53px;
+  }
+
+  #main_02 li p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+
+@media all and (max-width: 1100px) {
+  .sticky {
+    position: relative;
+    top: auto;
+  }
+
+  .main_title {
+    width: 100%;
+    overflow: hidden;
+    float: left;
+  }
+
+  .main01_con,
+  #main_02 ul {
+    width: 100%;
+    float: left;
+    clear: both;
+    margin-top: 50px;
+  }
+}
+
+@media all and (max-width: 1000px) {
+  #bo_sch .sch_input {
+    width: 60%;
+  }
+
+  #bo_sch {
+    width: 100%;
+  }
+}
+
+@media all and (max-width: 970px) {
+  #gnb #gnb_1dul {
+    display: none;
+  }
+
+  #tinquiry {
+    display: none !important;
+  }
+
+  #tnb {
+    display: inline-block !important;
+  }
+
+  .main_visual {
+    height: 772px;
+  }
+
+  .rolling .text h2 {
+    font-size: 50px;
+  }
+
+  .rolling .text p {
+    font-size: 20px;
+  }
+}
+
+@media all and (max-width: 950px) {
+  #ft .ft_right {
+    display: none;
+  }
+
+  #ft .ft_info {
+    width: 100%;
+  }
+}
+
+@media all and (max-width: 800px) {
+  .sVisual > div p {
+    font-size: 42px;
+  }
+
+  .frm_input {
+    height: 45px;
+  }
+
+  .wr_content textarea,
+  .frm_input {
+    font-size: 18px;
+  }
+
+  #bo_w .write_div {
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 790px) {
+  #sub_contents {
+    margin: 50px 0 170px;
+  }
+}
+
+@media all and (max-width: 750px) {
+  .main_contents > section {
+    padding: 90px 0;
+  }
+
+  .main_title .mnum {
+    font-size: 35px;
+  }
+
+  .main_title h2 {
+    font-size: 35px;
+    margin: 15px 0 24px 0;
+  }
+
+  .mtxt {
+    margin-top: 30px;
+  }
+
+  #main_03 h2 {
+    font-size: 42px;
+  }
+
+  .main01_con > img {
+    margin-bottom: 30px;
+  }
+
+  .main01_con > ul > li h3 {
+    font-size: 26px;
+    margin-bottom: 53px;
+  }
+
+  .main01_con > ul > li p {
+    font-size: 15px;
+  }
+}
+
+@media all and (max-width: 700px) {
+  .sVisual {
+    height: 340px;
+  }
+
+  #sidebar .snb .depth01_wrap {
+    display: block;
+    width: 100% !important;
+    justify-content: unset !important;
+  }
+
+  #sidebar .snb .depth01_wrap .depth02_tit {
+    width: 50%;
+    min-width: 50%;
+    float: right;
+  }
+
+  #sidebar .snb .depth01_wrap .depth02_tit a {
+    min-width: 100%;
+  }
+
+  #sidebar .snb .depth01_wrap .home {
+    display: none;
+  }
+
+  #sidebar .snb .depth01_wrap .depth01 {
+    width: 50%;
+    float: left;
+  }
+}
+
+@media all and (max-width: 650px) {
+  #main_03 .main04_btn a {
+    display: block;
+    margin: 10px 0;
+    font-size: 17px;
+    padding: 17px 23px;
+  }
+
+  #container #content {
+    padding: 80px 0;
+  }
+
+  .product_inquiry_wrap .write_div {
+    width: 100%;
+  }
+
+  #bo_w .write_div {
+    margin-bottom: 10px;
+  }
+
+  .wr_content textarea,
+  .frm_input {
+    padding: 10px;
+  }
+
+  .g-recapt {
+    margin-top: 35px;
+  }
+
+  .wr_content textarea,
+  .frm_input {
+    max-height: 200px;
+  }
+
+  #bo_w .bo_w_flie .file_wr {
+    height: 45px;
+    padding: 9px;
+  }
+
+  #bo_w .bo_w_flie .lb_icon {
+    height: 43px;
+    line-height: 43px;
+  }
+}
+
+@media all and (max-width: 600px) {
+  #hd {
+    height: 70px;
+  }
+
+  #logo {
+    top: 50%;
+  }
+
+  #logo a {
+    font-size: 30px;
+  }
+
+  #top_menu {
+    top: 18px;
+  }
+
+  .main_visual {
+    height: 574px;
+  }
+
+  .rolling .text h2 {
+    font-size: 39px;
+  }
+
+  .rolling .text p br {
+    display: none;
+  }
+
+  .rolling .text p {
+    font-size: 18px;
+    word-break: keep-all;
+  }
+
+  .main_contents > section {
+    padding: 60px 0;
+  }
+
+  .main_title .mnum {
+    font-size: 25px;
+  }
+
+  .main_title h2 {
+    font-size: 28px;
+    margin: 10px 0 20px 0;
+  }
+
+  .main_title p {
+    font-size: 15px;
+  }
+
+  .main01_con > img {
+    margin-bottom: 20px;
+    border-radius: 20px 0 20px 20px;
+  }
+
+  .main01_con > ul > li {
+    padding: 30px;
+    border-radius: 0 20px 20px 20px;
+  }
+
+  .main01_con > ul > li h3 {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  #main_02 ul {
+    margin-top: 0;
+  }
+
+  .main01_con {
+    margin-top: 30px;
+  }
+
+  #main_02 li {
+    margin-top: 18px;
+    border-radius: 20px;
+    padding: 30px;
+  }
+
+  #main_02 li h3 {
+    font-size: 23px;
+  }
+
+  #main_02 li p {
+    font-size: 15px;
+  }
+
+  #main_03 h2 {
+    font-size: 30px;
+  }
+
+  #bo_v_title .bo_v_tit {
+    font-size: 22px;
+    word-break: keep-all;
+    margin: 15px 0 0;
+    line-height: 28px;
+  }
+
+  #bo_v_title {
+    margin-bottom: 0;
+  }
+
+  #bo_v {
+    padding: 15px;
+  }
+
+  #bo_v_con {
+    min-height: 160px;
+  }
+
+  .bo_v_com {
+    margin: 10px 0;
+  }
+
+  .bo_v_nb {
+    margin: 0;
+  }
+
+  #bo_sch {
+    width: 100%;
+  }
+
+  #bo_sch .sch_input {
+    width: 58%;
+    padding-left: 5px;
+  }
+
+  #bo_sch select {
+    margin: 9px 0px 9px 5px;
+  }
+
+  .tbl_head01 td {
+    padding: 25px 15px;
+  }
+
+  #bo_list .td_datetime {
+    display: none;
+  }
+
+  .tbl_head01 thead th {
+    padding: 12px 0;
+  }
+
+  .wr_content textarea,
+  .frm_input {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  #bo_w .product_inquiry_wrap .write_div {
+    width: 100%;
+    clear: both;
+    margin-right: 0;
+  }
+}
+
+@media all and (max-width: 500px) {
+  #bo_list .td_hit {
+    display: none;
+  }
+}
+
+@media all and (max-width: 450px) {
+  .main01_con > ul > li {
+    width: 100%;
+  }
+
+  .main01_con > ul > li:last-child {
+    margin-top: 10px;
+  }
+
+  #ft {
+    padding: 50px 0;
+  }
+
+  .sVisual > div p {
+    font-size: 30px;
+  }
+}
+
+@media all and (max-width: 400px) {
+  #container #content {
+    padding: 50px 0;
+  }
+
+  .m_tnb {
+    text-align: left;
+  }
+
+  #total_m_lay {
+    padding: 0 5.5%;
+  }
+
+  .btnMenuClose {
+    background: none;
+    top: 0px;
+    right: 0px;
+  }
+
+  .btnMenuClose:before,
+  .btnMenuClose:after {
+    background-color: #000;
+  }
+
+  .m_tnb {
+    padding-bottom: 20px;
+  }
+
+  .total_m > ul > li {
+    font-size: 16px !important;
+  }
+}
+
+@media all and (max-width: 400px) {
+  .main_visual {
+    height: 455px;
+  }
+
+  .rolling .text h2 {
+    font-size: 30px;
+  }
+
+  .rolling .text p {
+    font-size: 16px;
+  }
+
+  #sidebar .snb .depth01_wrap .depth01 {
+    display: none;
+  }
+
+  #sidebar .snb .depth01_wrap .depth02_tit {
+    width: 100%;
+  }
+
+  .wr_content textarea,
+  .frm_input {
+    font-size: 16px;
+  }
+
+  #bo_sch select {
+    width: 90px;
+  }
+
+  #bo_sch .sch_input {
+    width: 50%;
+  }
+
+  .nb_date {
+    display: none;
+  }
+
+  .bo_v_nb li {
+    padding: 15px;
+  }
+
+  .bo_v_nb li .nb_tit {
+    padding-bottom: 5px;
+  }
+}
+
+@media all and (max-width: 370px) {
+  .sVisual > div p {
+    font-size: 24px;
+  }
+}
